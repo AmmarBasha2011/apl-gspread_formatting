@@ -1,0 +1,20 @@
+{
+  "name": "gspread_formatting",
+  "package": "gspread-formatting",
+  "version": "1.0.0",
+  "title": "مكتبة gspread_formatting — مكتبة gspread_formatting للغة APL للغة APL",
+  "description": "مكتبة gspread_formatting للغة APL. كلمات عربية للغة APL تلف حزمة gspread_formatting.",
+  "entry": "gspread_formatting_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gspread-formatting"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gspread_formatting"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gspread_formatting"
+}
