@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة gspread_formatting للغة APL
 
 مكتبة gspread_formatting للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gspread_formatting`.
